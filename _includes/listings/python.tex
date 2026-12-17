@@ -1,0 +1,71 @@
+
+\input{../_includes/listings/style_code.tex}
+
+% ======================================
+% PYTHON
+% ======================================
+
+\lstdefinelanguage{PythonCustom}{
+  language=Python,
+  morekeywords={
+    % Contrôle de flux
+    if, elif, else,
+    for, while, break, continue,
+    pass, return, yield,
+
+    % Exceptions
+    try, except, finally, raise,
+    assert,
+
+    % Déclarations
+    def, class, lambda,
+    global, nonlocal,
+    import, from, as,
+
+    % Programmation asynchrone
+    async, await,
+
+    % Gestion de contexte
+    with,
+
+    % Opérateurs logiques
+    and, or, not, in, is,
+
+    % Valeurs particulières
+    True, False, None
+  },
+  morekeywords=[2]{
+    % Fonctions intégrées
+    print, len, range, enumerate,
+    zip, map, filter, sorted,
+    reversed, sum, min, max,
+    abs, round, pow,
+    type, isinstance, issubclass,
+    str, int, float, bool,
+    list, tuple, dict, set,
+    frozenset, bytes, bytearray,
+    input, open, super, property,
+    staticmethod, classmethod,
+    getattr, setattr, hasattr,
+    delattr, dir, vars, id,
+    hash, repr, format,
+    iter, next, any, all,
+    callable, chr, ord,
+    bin, oct, hex, divmod,
+    help, breakpoint
+  },
+  keywordstyle=\color{jsColor}\bfseries,
+  keywordstyle=[2]\color{sqlColor},
+  sensitive=true,
+  morecomment=[l]{\#},
+  morestring=[b]',
+  morestring=[b]"
+}
+
+\lstnewenvironment{pythoncode}[1][]{
+  \lstset{
+    style=styleCode,
+    language=PythonCustom,
+    #1
+  }
+}{}
