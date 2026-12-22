@@ -8,34 +8,20 @@
 \lstdefinelanguage{PythonCustom}{
   language=Python,
   morekeywords={
-    % Contrôle de flux
     if, elif, else,
     for, while, break, continue,
     pass, return, yield,
-
-    % Exceptions
     try, except, finally, raise,
     assert,
-
-    % Déclarations
     def, class, lambda,
     global, nonlocal,
     import, from, as,
-
-    % Programmation asynchrone
     async, await,
-
-    % Gestion de contexte
     with,
-
-    % Opérateurs logiques
     and, or, not, in, is,
-
-    % Valeurs particulières
     True, False, None
   },
   morekeywords=[2]{
-    % Fonctions intégrées
     print, len, range, enumerate,
     zip, map, filter, sorted,
     reversed, sum, min, max,
@@ -58,6 +44,7 @@
   keywordstyle=[2]\color{sqlColor},
   sensitive=true,
   morecomment=[l]{\#},
+  commentstyle=\color{codeComment}\itshape,
   morestring=[b]',
   morestring=[b]"
 }
